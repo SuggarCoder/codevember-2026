@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Darker_Grotesque, Karla } from "next/font/google";
-import { HubShell } from "@/shared/hub/HubShell";
+import { ExperienceShell } from "./ExperienceShell";
 import "./globals.css";
 import "./hub.css";
 
@@ -18,7 +18,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
         <div className="cv-root">
-          <HubShell>{children}</HubShell>
+          <ExperienceShell>{children}</ExperienceShell>
         </div>
       </body>
     </html>

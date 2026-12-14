@@ -207,7 +207,7 @@ You need [Node.js](https://nodejs.org) 20.9 or newer, and a browser with WebGPU,
 | 14 | [Tension](14-tension) | An orb web beaded with dew, in four weathers. Pluck a thread and the spider comes running. |
 | 15 | [Mirage](15-mirage) | A little desert whose sand turns to water under your hand, and grows into an oasis. |
 | 16 | [Spore](16-spore) | A forest floor at night where spores you let go grow into a glowing, spreading bloom. |
-| 17 | [Kelp](17-kelp) | A kelp forest under a moving surface, with curious sardines. Stir the water and pull the kelp. |
+| 17 | [Kelp](17-kelp) | A kelp forest under a moving surface, with curious sardines. Stir the water and pull the kelp. [Mission: Undertow](17-kelp/mission-undertow/) adds a first-person dive. |
 | 18 | [Pendulum](18-pendulum) | A can of paint swinging over a canvas. Toss it and it draws. |
 | 19 | [Erosion](19-erosion) | A clay sculpture in a shaft of light. Drag across it to wear it away. |
 | 20 | [Cocoon](20-cocoon) | A chrysalis under a branch. Tap it and a butterfly climbs out and flies away. |

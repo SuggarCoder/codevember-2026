@@ -618,7 +618,7 @@ export function Hud({ day, hint, hintControls, prompt, notes, overview, Overlay,
       <div className="cv-title" key={day.day}>
         <motion.div variants={inTurn(0.09, 0.12)} initial="hidden" animate="show">
           <motion.p className="cv-title-day" variants={rise}>
-            Day {pad(day.day)}
+            Day {pad(day.day)}{day.day === 17 && <Link data-cv-full prefetch={false} href="/17-kelp/mission-undertow/"> · Mission: Undertow ↗</Link>}
           </motion.p>
           <div className="cv-title-row">
             <motion.h1 variants={riseBig}>{day.word}</motion.h1>
